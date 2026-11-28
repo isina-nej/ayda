@@ -1,0 +1,108 @@
+html[dir='rtl'] .app-calendar {
+  .fc.fc-direction-rtl {
+    direction: rtl;
+    text-align: right;
+  }
+
+  .fc {
+    .fc-scroller-harness {
+      direction: ltr;
+    }
+    &.fc-direction-rtl .fc-scroller-harness > .fc-scroller {
+      direction: rtl;
+    }
+
+    .fc-toolbar {
+      flex-direction: row !important;
+      gap: 0.75rem;
+      .fc-toolbar-chunk:first-child {
+        flex-direction: row;
+        gap: 0.25rem;
+      }
+    }
+
+    .fc-header-toolbar {
+      .fc-prev-button,
+      .fc-next-button {
+        transform: none !important;
+      }
+    }
+
+    .fc-toolbar .fc-button-group {
+      .fc-button:first-child {
+        border-radius: 0 0.357rem 0.357rem 0 !important;
+      }
+      .fc-button:last-child {
+        border-radius: 0.357rem 0 0 0.357rem !important;
+      }
+    }
+
+    .fc-daygrid-day-bottom {
+      text-align: right;
+    }
+
+    .fc-popover {
+      margin-right: 0;
+    }
+
+    .session-event {
+      overflow: hidden;
+      border: 0;
+      cursor: pointer;
+    }
+
+    .session-event-content {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      width: 100%;
+      min-width: 0;
+      overflow: hidden;
+      padding: 0.1rem 0.25rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .session-event-time {
+      flex-shrink: 0;
+      opacity: 0.85;
+    }
+
+    .session-event-title {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .fc-timegrid-event .session-event-content {
+      flex-wrap: wrap;
+      align-items: flex-start;
+      padding: 0.25rem 0.35rem;
+      .session-event-title {
+        white-space: normal;
+        width: 100%;
+      }
+    }
+
+    .fc-list-event .session-event-content {
+      padding: 0;
+      font-size: inherit;
+      color: inherit;
+      overflow: visible;
+      .session-event-title {
+        white-space: normal;
+      }
+    }
+
+    .fc-list-event-time {
+      white-space: nowrap;
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    .fc .fc-daygrid-event .session-event-time {
+      display: none;
+    }
+  }
+}

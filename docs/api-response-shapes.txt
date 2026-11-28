@@ -1,0 +1,79 @@
+GET /Technology => Array(15) of {id,iconAddress,techName,describe}
+GET /Term => Array(20) of {id,termName,startDate,expire,endDate}
+GET /v2/tournament/user/mentor => {data:[0]{}, count:number}
+GET /v2/tournament/user/Tournament => {data:[0]{}, count:number}
+GET /log/request => Array(105) of {date,totalCount,avg}
+GET /News => {news:[2]{id,title,googleTitle,googleDescribe,miniDescribe,describe,keyword,shortLink,currentImageAddress,currentImageAddressTumb,insertDate,updateDate,isSlider,active,userId,newsCatregoryId,newsRate,currentView,addUserProfileImage,currentUserIsLike,addUserFullName,currentDissLikeCount,currentLikeCount,currentUserIsDissLike,dissLikeId,newsCatregoryName,likeId}, totalCount:number}
+GET /Home/GetTeachers => Array(1) of {courseCounts,fullName,teacherId,linkdinProfileLink,pictureAddress}
+GET /Home/LandingReport => {teacherCount:number, studentCount:number, courseCount:number}
+GET /User/UserMannage => {listUser:[2]{id,fName,lName,userName,password,currentPictureAddress,gmail,phoneNumber,active,isDelete,recoveryEmail,twoStepAuth,userAbout,linkdinProfile,telegramLink,receiveMessageEvent,homeAdderess,nationalCode,gender,latitude,longitude,insertDate,birthDay,userRoles,pictureAddress,roles,fname,lname,profileCompletionPercentage}, totalCount:number, roles:[4]{id,name}}
+GET /Building => Array(13) of {id,buildingName,floor,latitude,longitude,active}
+GET /ClassRoom => Array(11) of {id,classRoomName,capacity,buildingId,building}
+GET /CourseSocialGroup => Array(16) of {id,groupLink,groupName,courseId,course}
+GET /Department => Array(17) of {id,name,buildingId,managerId,building,depName,buildingName}
+GET /Report/DashboardReport => {allUser:number, inCompeletUserCount:number, allReserve:number, allReserveAccept:number, allPaymentCost:number, activeUserPercent:number, interActiveUserPercent:number, reserveAcceptPercent:number, reserveNotAcceptPercent:number}
+GET /Report/DashboardTechnologyReport => Array(15) of {countUsed,techName}
+GET /Home/GetCourseDetails => {courseTech:[2]{tech}, currentRate:number, courseRate:number, studentCount:number, teacherName:string, likeCount:number, dissLikeCount:number, courseStatusName:string, statusName:string, courseId:string, title:string, describe:string, isDelete:boolean, active:boolean, miniDescribe:string, googleTitle:string, imageAddress:string, cost:number, startTime:string, endTime:string, tumbImageAddress:string, teacherId:number, courseLvlId:string, statusId:string, capacity:number, courseLevelName:string, isCourseReseve:boolean, userIsLiked:boolean, userIsDissLike:boolean, currentUserDissLike:boolean, currentUserSetRate:boolean, userFavorite:boolean, currentUserLike:string, isUserFavorite:boolean, isActive:boolean, isExpire:boolean}
+GET /News/GetRepliesComments => Array(229) of {id,newsId,parentId,inserDate,title,describe,userId,currentUserIsDissLike,currentUserIsLike,dissLikeCount,likeCount,currentUserLikeId}
+GET /News/GetNewsComments => Array(126) of {id,newsId,parentId,inserDate,title,describe,userId,user,userFullName,userPicture,currentUserIsDissLike,currentUserIsLike,dissLikeCount,likeCount,currentUserLikeId}
+GET /News/GetListNewsCategory => Array(10) of {id,categoryName,googleTitle,GoogleDescribe}
+GET /News/GetAdminNewsComments => Array(229) of {id,newsId,parentId,inserDate,title,describe,userId}
+GET /Course/GetCreate => {courseTypeDtos:[2]{id,typeName}, technologyDtos:[15]{id,iconAddress,techName,describe}, statusDtos:[5]{id,iconAddress,statusName}, courseLevelDtos:[12]{id,iconAddress,levelName}, teachers:[1]{teacherId,fullName}, termDtos:[20]{id,termName,startDate,expire,endDate}, classRoomDtos:[11]{id,classRoomName,capacity,buildingId}}
+GET /Home/GetCoursesWithPagination => {totalCount:number, courseFilterDtos:[2]{courseId,title,describe,isDelete,active,miniDescribe,googleTitle,imageAddress,cost,startTime,endTime,tumbImageAddress,teacherId,courseLvlId,lastUpdate,statusId,capacity,courseRate,status,technologyList,likeCount,userIsLiked,currentUserDissLike,dissLikeCount,levelName,currentRegistrants,teacherName,userLikedId,statusName}}
+GET /Home/GetCoursesTop => Array(47) of {courseId,title,describe,isDelete,active,miniDescribe,googleTitle,imageAddress,cost,startTime,endTime,tumbImageAddress,teacherId,courseLvlId,lastUpdate,statusId,capacity,courseRate,status,technologyList,likeCount,userIsLiked,currentUserDissLike,dissLikeCount,levelName,currentRegistrants,teacherName,userLikedId,userLikeId,statusName,commandCount}
+GET /Course/CourseList => {courseDtos:[2]{courseId,title,describe,isDelete,active,miniDescribe,googleTitle,imageAddress,cost,startTime,endTime,tumbImageAddress,teacherId,courseLvlId,lastUpdate,statusId,capacity,courseTech,teacher,fullName,isActive,isExpire}, totalCount:number}
+GET /Status => Array(5) of {id,iconAddress,statusName}
+GET /Home/GetTechnologies => Array(15) of {id,iconAddress,techName,describe}
+GET /CourseType/GetCourseTypes => Array(2) of {id,typeName}
+GET /CourseLevel/GetAllCourseLevel => Array(12) of {id,iconAddress,levelName}
+STATUS-WITHOUT-TOKEN 401 /Schedual/GetStudentScheduals
+STATUS-WITHOUT-TOKEN 401 /Session/GetSessionHomeWork
+STATUS-WITHOUT-TOKEN 401 /Session/StudentHomeworkList
+STATUS-WITHOUT-TOKEN 401 /Session/SessionDetail
+STATUS-WITHOUT-TOKEN 404 /SharePanel/GetMyJobHistories
+STATUS-WITHOUT-TOKEN 404 /SharePanel/GetJobHistory
+STATUS-WITHOUT-TOKEN 404 /SharePanel/GetJobHistoriesAdmin
+STATUS-WITHOUT-TOKEN 401 /ticket/AllTickets
+STATUS-WITHOUT-TOKEN 401 /ticket/AllTicketsNotAccepted
+STATUS-WITHOUT-TOKEN 401 /ticket/AllTicketsMine
+STATUS-WITHOUT-TOKEN 401 /ticket/AllTicketsMineUser
+STATUS-WITHOUT-TOKEN 401 /v2/multiAccount/myAccounts
+STATUS-WITHOUT-TOKEN 401 /v2/tournament/admin/mentor
+STATUS-WITHOUT-TOKEN 401 /v2/tournament/admin/Tournament
+STATUS-WITHOUT-TOKEN 401 /v2/notification/alert/mineNoSeen
+STATUS-WITHOUT-TOKEN 422 /Home/GetTeacherDetails
+STATUS-WITHOUT-TOKEN 401 /SharePanel/GetProfileInfo
+STATUS-WITHOUT-TOKEN 401 /SharePanel/GetMyCourses
+STATUS-WITHOUT-TOKEN 401 /SharePanel/GetMyFavoriteCourses
+STATUS-WITHOUT-TOKEN 401 /SharePanel/GetMyFavoriteNews
+STATUS-WITHOUT-TOKEN 401 /SharePanel/GetMyCoursesReserve
+STATUS-WITHOUT-TOKEN 401 /CoursePayment/UserPayList
+STATUS-WITHOUT-TOKEN 401 /CoursePayment/StudentUserPayList
+STATUS-WITHOUT-TOKEN 401 /CoursePayment/ListOfWhoIsPay
+STATUS-WITHOUT-TOKEN 401 /CoursePayment
+STATUS-WITHOUT-TOKEN 401 /SharePanel/GetSecurityInfo
+STATUS-WITHOUT-TOKEN 401 /SharePanel/GetMyCoursesComments
+STATUS-WITHOUT-TOKEN 401 /SharePanel/GetMyNewsComments
+STATUS-WITHOUT-TOKEN 401 /CourseUser/GetCourseUserList
+STATUS-WITHOUT-TOKEN 401 /AssistanceWork
+STATUS-WITHOUT-TOKEN 401 /CourseAssistance
+STATUS-WITHOUT-TOKEN 404 /CourseUser/GetListMyCourseUser
+STATUS-WITHOUT-TOKEN 404 /CourseUser/GetCourseUserId
+STATUS-WITHOUT-TOKEN 404 /CourseUser/GetCourseUserIdAdmin
+STATUS-WITHOUT-TOKEN 401 /Schedual/GetAdminScheduals
+STATUS-WITHOUT-TOKEN 401 /Schedual/GetTeacherScheduals
+STATUS-WITHOUT-TOKEN 401 /Course/TeacherCourseList
+STATUS-WITHOUT-TOKEN 401 /News/AdminNewsFilterList
+STATUS-WITHOUT-TOKEN 401 /News/GetAdminRepliesComments
+STATUS-WITHOUT-TOKEN 404 /News/GetNewsFile
+STATUS-WITHOUT-TOKEN 404 /News/GetNewsFileList
+STATUS-WITHOUT-TOKEN 401 /Course/CommentManagment
+STATUS-WITHOUT-TOKEN 401 /Course/CommentManagmentTeacher
+STATUS-WITHOUT-TOKEN 401 /CourseReserve
+STATUS-WITHOUT-TOKEN 400 /CourseGroup/GetCourseGroup
+STATUS-WITHOUT-TOKEN 401 /CourseGroup/Details
+STATUS-WITHOUT-TOKEN 401 /CourseGroup
+STATUS-WITHOUT-TOKEN 401 /Ban/Cases
+STATUS-WITHOUT-TOKEN 401 /Ban/Identities
+STATUS-WITHOUT-TOKEN 401 /Ban/Stats
+STATUS-WITHOUT-TOKEN 401 /Ban/Lookup

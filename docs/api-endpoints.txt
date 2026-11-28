@@ -1,0 +1,242 @@
+GET /Schedual/GetStudentScheduals/{SchedualId} | SchedualId(p) 
+GET /Schedual/GetStudentScheduals | startDate(q) endDate(q) StudentId(q) 
+POST /Session/AddCourseUserHomeWork  | json:{"hwid":"7vVAYIoIOoMuHvgpx9IOd","cstudentId":"1"}
+POST /Session/AddExerciseFile  
+POST /Session/AddSessionHomeWork  | json:{"sessionId":"k2W38FlJ5cgk7l4YTwb09","hwTitle":"بمیر","hwDescribe":"بمیر"}
+POST /Session/AddSessionFile  
+POST /Session/AddSessionFileWithUrl | SessionId(q) Url(q) 
+POST /Session/Student_AP  | json:{"sessionId":"k2W38FlJ5cgk7l4YTwb09","present":true,"studentHand":false,"absentReason":null}
+DELETE /Session/DeleteExserciseFile  | json:{"exerciseFileId":"<uuid>"}
+DELETE /Session/DeleteSessionFile  | json:{"sessionFileId":"myN5nkvJEbvftbGE6-5lu"}
+GET /Session/GetSessionHomeWork | SessionId(q) 
+GET /Session/StudentHomeworkList  
+GET /Session/SessionDetail | SessionId(q) 
+GET /SharePanel/ChangeRecovery/{SendValue} | SendValue(p) 
+GET /SharePanel/GetMyJobHistories  
+GET /SharePanel/GetJobHistory | HistoryId(q) 
+POST /SharePanel/CreateJobHistory  | json:{"jobTitle":"<string>","aboutJob":"<string>","companyWebSite":"<string>","companyLinkdin":"<string>","workStartDate":"<dateTime>","workEndDate":"<dateTime>","inWork":"<boolean>","companyName":"<string>"}
+POST /SharePanel/UpdateJobHistory  | json:{"jobTitle":"<string>","aboutJob":"<string>","companyWebSite":"<string>","companyLinkdin":"<string>","workStartDate":"<dateTime>","workEndDate":"<dateTime>","inWork":"<boolean>","companyName":"<string>","userId":"<long>","id":"<long>"}
+DELETE /SharePanel/DeleteJobHistory | HistoryId(q) 
+GET /SharePanel/GetJobHistoriesAdmin  
+POST /SharePanel/HistoryToIndex | JobId(q) show(q) 
+GET /Technology  
+PUT /Technology  | json:{"techName":"<string>","parentId":"<integer>","describe":"<string>","iconAddress":"<string>","id":"<integer>"}
+POST /Technology  | json:{"techName":"<string>","parentId":"<integer>","describe":"<string>","iconAddress":"<string>"}
+GET /Term/{Id} | Id(p) 
+POST /Term/AddTermCloseDate  | json:{"startCloseDate":"<dateTime>","endCloseDate":"<dateTime>","termId":"<integer>","closeReason":"<string>"}
+PUT /Term/UpdateTermCloseDate  | json:{"startCloseDate":"<dateTime>","endCloseDate":"<dateTime>","termId":"<integer>","closeReason":"<string>","id":"<long>"}
+GET /Term  
+PUT /Term  | json:{"id":"Tp-RHadwkre0dQLpKFXPA","termName":"21","departmentId":"<integer>","startDate":"2025-07-20T21:12:55.695Z","endDate":"2025-07-20T21:12:55.695Z","expire":false}
+POST /Term  | json:{"termName":"<string>","departmentId":"<integer>","startDate":"2025-07-20T21:12:55.695Z","endDate":"2025-07-20T21:12:55.695Z"}
+GET /User/UserSkills/{UserId} | UserId(p) 
+POST /ticket/ExistTicket/addOverview  | json:{"overview":"dnwnd","rate":1.8,"solved":false,"ticketId":"1"}
+POST /ticket/message/sendUser  | json:{"text":"cskcsck kvs","ticketId":"1"}
+POST /ticket/message/sendSupport  | json:{"text":"cskcsck kvs","ticketId":"1"}
+GET /ticket/message/chatDetailUser/{id} | id(p) 
+GET /ticket/autoComplete/{text} | text(p) 
+PATCH /message/seen/{messageId} | messageId(p) 
+POST /ticket/createTicket  | json:{"describe":"cskcsck kvs","problem":"hi","errorId":null,"ticketTypeId":null}
+GET /ticket/AllTickets | pageNumber(q) perPage(q) query(q) 
+GET /ticket/AllTicketsNotAccepted | pageNumber(q) perPage(q) query(q) 
+GET /ticket/AllTicketsMine | pageNumber(q) perPage(q) query(q) 
+GET /ticket/AllTicketsMineUser | pageNumber(q) perPage(q) query(q) 
+PATCH /ticket/acceptTicket/{ticketId} | ticketId(p) 
+PATCH /ticket/checkExistTicket | title(q) 
+POST /v2/multiAccount/addAccount  | json:{"phoneOrGmail":"09119573442","password":"1","rememberMe":true}
+GET /v2/multiAccount/myAccounts  
+PATCH /v2/multiAccount/removeAccount/{id} | id(p) 
+PATCH /v2/multiAccount/activeAccount/{id} | id(p) 
+GET /v2/tournament/user/mentor | query(q) perPage(q) page(q) isActive(q) 
+POST /v2/tournament/user/createTeam  | json:{"name":"hero","mentorId":"TfE75Gp210Ec0-DV0EwBQ","tournamentId":"Y0ljtXRJe22JQJc37Fnzj"}
+POST /v2/tournament/user/createTeamWithTeammate  | json:{"name":"hero","teammates":["taha"],"mentorId":"TfE75Gp210Ec0-DV0EwBQ","tournamentId":"Y0ljtXRJe22JQJc37Fnzj"}
+POST /v2/tournament/user/addTeammates  | json:{"teammates":["hero"],"teamId":"oOs0h4WZ-s-sSNorDTs3V"}
+GET /v2/tournament/user/Tournament | query(q) perPage(q) page(q) isActive(q) tournamentId(q) 
+GET /v2/tournament/user/Tournament/RNgEmdGGfqOIRKGC5nSQ0  
+POST /v2/tournament/admin/createMentor  | json:{"name":"taha rahimy"}
+GET /v2/tournament/admin/mentor | query(q) perPage(q) page(q) isActive(q) 
+POST /v2/tournament/admin/scoreCriterion/create  | json:{"name":"code style","tournamentId":"Y0ljtXRJe22JQJc37Fnzj","min":0,"max":10}
+PUT /v2/tournament/admin/scoreCriterion/update  | json:{"name":"code style","tournamentId":"Y0ljtXRJe22JQJc37Fnzj","min":0,"max":100,"id":"--7T8JtPOjGLRipqwJ8nm"}
+GET /v2/tournament/admin/scoreCriterion/all/{tournamentId} | tournamentId(p) 
+DELETE /v2/tournament/admin/scoreCriterion/del/{id} | id(p) 
+POST /v2/tournament/admin/createTournament  | json:{"name":"دفاع ری اکت تابستان","termId":"X6lRHRvT3_TXNQoVOp-NG","courseId":"t1"}
+PATCH /v2/tournament/admin/statusTournament  | json:{"id":"Y0ljtXRJe22JQJc37Fnzj","status":false}
+GET /v2/tournament/admin/TournamentFull/{id} | id(p) 
+GET /v2/tournament/admin/Tournament | query(q) perPage(q) page(q) isActive(q) 
+GET /v2/tournament/referee/ScoreFields/{TournamentId} | TournamentId(p) 
+GET /v2/tournament/referee/myScore/{TournamentId} | TournamentId(p) 
+GET /v2/tournament/referee/ScoreDetail/{teamId} | teamId(p) 
+DELETE /v2/tournament/referee/score/{ScoreId} | ScoreId(p) 
+PUT /v2/tournament/referee/updateScore/{id} | id(p) | json:{"id":"","score":""}
+POST /v2/tournament/referee/addScore  | json:{"listOfScore":[{"fieldId":"nSsRYGXlvLL0rslP7zuIz","score":"5"},{"fieldId":"UZJxnuFnz33fJMJ38NNML","score":"5"}],"teamId":"fxGj0sonF4VNxxlH_QfK5"}
+GET /v2/tournament/admin/fullScore/{TournamentId} | TournamentId(p) 
+GET /v2/tournament/admin/ScoreDetail/{teamId}/{refreeId} | teamId(p) refreeId(p) 
+GET /v2/notification/alert/mineNoSeen  
+POST /AddCourseDissLike | CourseId(q) 
+PATCH /v2/notification/alert/see/{id} | id(p) 
+POST /v2/notification/alert/add  | json:{"message":"1","userId":5}
+GET /log/request  
+POST /v2/errorHandeling/createError  | json:{"phoneNumber":"09119573449","curl":"1","description":"true"}
+GET /  
+POST /News/CreateNewsFile  
+PUT /News/UpdateNewsFile  
+DELETE /News/DeleteNewsFile | fileId(q) 
+PUT /News/UpdateNewsCategory  
+PUT /News/UpdateNewsComment  | json:{"id":"<uuid>","newsId":"<uuid>","title":"<string>","describe":"<string>","accept":"<boolean>"}
+GET /News | PageNumber(q) RowsOfPage(q) SortingCol(q) SortType(q) Query(q) NewsCategoryId(q) 
+GET /Home/GetTeachers  
+GET /Home/GetTeacherDetails | TeacherId(q) 
+GET /Home/LandingReport  
+GET /SiteSetting/{Id} | Id(p) 
+GET /SharePanel/GetProfileInfo  
+PUT /SharePanel/UpdateProfileInfo  
+POST /SharePanel/AddProfileImage  
+POST /SharePanel/SelectProfileImage  
+DELETE /SharePanel/DeleteProfileImage  
+POST /SharePanel/ChangePassword  | json:{"oldPassword":"<string>","newPassword":"<string>"}
+GET /SharePanel/GetMyCourses | PageNumber(q) RowsOfPage(q) SortingCol(q) SortType(q) Query(q) 
+GET /SharePanel/GetMyFavoriteCourses  
+GET /SharePanel/GetMyFavoriteNews  
+GET /SharePanel/GetMyCoursesReserve  
+GET /User/UserMannage | PageNumber(q) RowsOfPage(q) SortingCol(q) SortType(q) Query(q) IsActiveUser(q) IsDeletedUser(q) roleId(q) 
+GET /User/UserDetails/{UserId} | UserId(p) 
+POST /User/CreateUser  | json:{"lastName":"<string>","firstName":"<string>","gmail":"<string>","password":"<string>","phoneNumber":"<string>","isStudent":"<boolean>","isTeacher":"<boolean>"}
+PUT /User/UpdateUser | query(q) perPage(q) page(q) isActive(q) tournamentId(q) | json:{"id":"106","fName":"sobhan","lName":"arab","userName":"sobhankhaok","gmail":"sobhanarab30@gmail.com","phoneNumber":"09330881795","active":true,"isDelete":false,"isTecher":true,"isStudent":true,"recoveryEmail":null,"twoStepAuth":false,"userAbout":"Front End Developer","currentPictureAddress":"","linkdinProfile":"www.linkedin.com/in/sobhan-arabkhazaeli","telegramLink":"rgkeglerglrmed.tme","receiveMessageEvent":false,"homeAdderess":"ساری","nationalCode":"2081242570","gender":true,"latitude":"29.0","longitude":"63.0","insertDate":"2025-05-20T15:11:13.908Z","birthDay":"2005-10-20T15:11:13.908Z"}
+DELETE /User/DeleteUser  | json:{"userId":"<long>"}
+PUT /User/ReverseToActiveUser  | json:{"userId":"<long>"}
+POST /User/AddUserAccess | Enable(q) | json:{"roleId":"<integer>","userId":"<long>"}
+POST /Sign/LoginTelegram/{code}/{phoneOrGmail} | code(p) phoneOrGmail(p) 
+GET /CoursePayment/UserPayList | CourseId(q) StudentId(q) 
+GET /CoursePayment/StudentUserPayList | CourseId(q) 
+GET /CoursePayment/ListOfWhoIsPay | CourseId(q) 
+GET /CoursePayment/{Id} | Id(p) 
+GET /CoursePayment | CourseId(q) 
+PATCH /NewVersion/CoursePayment/StepOneToPay/{reserveId} | reserveId(p) | json:{"callbackUrl":"http://localhost:5173"}
+PATCH /NewVersion/CoursePayment/StepTwoToPay/{reserveId} | reserveId(p) | json:{"Authority":"http://localhost:5173"}
+GET /SharePanel/GetSecurityInfo  
+PUT /SharePanel/EditSecurity  | json:{"twoStepAuth":"<boolean>","recoveryEmail":"<string>","telegramUsername":"<string>"}
+GET /SharePanel/GetMyCoursesComments  
+GET /SharePanel/GetMyNewsComments  
+GET /CourseUser/GetCourseUserList | CourseId(q) PageNumber(q) RowsOfPage(q) SortingCol(q) SortType(q) Query(q) 
+GET /AssistanceWork/{Id} | Id(p) 
+GET /AssistanceWork  
+PUT /AssistanceWork  | json:{"worktitle":"<string>","workDescribe":"<string>","assistanceId":"<uuid>","workDate":"<dateTime>","id":"<uuid>"}
+POST /AssistanceWork  | json:{"worktitle":"hard","workDescribe":"AkeWiX-FVQ1NQv92uVW1s","assistanceId":"AkeWiX-FVQ1NQv92uVW1s","workDate":"<dateTime>"}
+GET /Building/{Id} | Id(p) 
+PUT /Building/Active  | json:{"active":true,"id":"xuITopwexmBoWVYP-HVZ6"}
+GET /Building  
+PUT /Building  | json:{"id":"طuITopwexmBoWVYP-HVZ6","buildingName":"<string>","floor":3,"latitude":"<string>","longitude":"<string>","active":true}
+POST /Building  | json:{"id":"<integer>","buildingName":"<string>","floor":1,"latitude":"<string>","longitude":"<string>"}
+GET /ClassRoom/{Id} | Id(p) 
+GET /ClassRoom  
+PUT /ClassRoom  | json:{"id":"<integer>","classRoomName":"<string>","capacity":"<integer>","buildingId":"<integer>"}
+POST /ClassRoom  | json:{"id":"<integer>","classRoomName":"<string>","capacity":1,"buildingId":"xuITopwexmBoWVYP-HVZ6"}
+GET /CourseAssistance/{Id} | Id(p) 
+GET /CourseAssistance  
+PUT /CourseAssistance  | json:{"courseId":"<uuid>","userId":"<long>","id":"<uuid>"}
+POST /CourseAssistance  | json:{"courseId":"a7f7cbcf-8a03-4387-8972-8fd63d8fbe76","userId":6}
+POST /CourseLevel  | json:{"id":"<integer>","levelName":"<string>"}
+GET /CourseSocialGroup/{Id} | Id(p) 
+GET /CourseSocialGroup  | json:{"groupName":"<string>","groupLink":"<string>","courseId":"<uuid>","id":"<uuid>"}
+POST /CourseSocialGroup  | json:{"groupName":"Bahr","groupLink":"https://t.me/Bahr_AC","courseId":"a7f7cbcf-8a03-4387-8972-8fd63d8fbe76"}
+GET /CourseUser/GetListMyCourseUser  
+GET /CourseUser/GetCourseUserId | CourseId(q) 
+GET /CourseUser/GetCourseUserIdAdmin | CourseId(q) UserId(q) 
+GET /Department/{Id} | Id(p) 
+GET /Department  
+PUT /Department  | json:{"id":"<integer>","depName":"<string>","buildingId":"<integer>"}
+POST /Department  | json:{"id":"<integer>","depName":"<string>","buildingId":"xuITopwexmBoWVYP-HVZ6"}
+GET /Report/DashboardReport  
+GET /Report/DashboardTechnologyReport  
+PUT /Schedual/LockToRiase  | json:{"active":"<boolean>","id":"<uuid>"}
+POST /Schedual/AddSchedualSingle | currentCurseId(q) | json:{"courseGroupId":"5","startDate":"2025-07-21T09:39:13.004Z","startTime":"14:00","endTime":"15:00","weekNumber":1,"rowEffect":4}
+GET /Schedual/GetAdminScheduals | startDate(q) endDate(q) 
+GET /Schedual/GetTeacherScheduals | startDate(q) endDate(q) 
+GET /Course/{id} | id(p) 
+GET /Home/GetCourseDetails | CourseId(q) 
+GET /Course/TeacherCourseList | PageNumber(q) RowsOfPage(q) SortingCol(q) SortType(q) Query(q) 
+POST /Course  
+PUT /Course  
+POST /Course/SetNewImageForCourse  
+POST /Course/SetNewImageUrlForCourse | ImageAddress(q) ThumbImageAddress(q) CourseId(q) 
+POST /Course/AddCourseTechnology | courseId(q) | json:[{"techId":"<integer>"},{"techId":"<integer>"}]
+POST /Course/AddCourseDissLike | CourseId(q) 
+POST /Course/AddCourseLike | CourseId(q) 
+POST /Course/AddCourseFavorite  | json:{"courseId":"<uuid>"}
+POST /Course/SetCourseRating | CourseId(q) RateNumber(q) 
+PUT /Course/ActiveAndDeactiveCourse  | json:{"active":true,"id":"3fa85f64-5717-4562-b3fc-2c963f66afa6"}
+DELETE /Course/DeleteCourseLike  
+DELETE /Course/DeleteCourseFavorite  
+DELETE /Course/DeleteCourse  | json:{"active":"<boolean>","id":"<uuid>"}
+PUT /Course/UpdateCourseStatus  
+PUT /Course/SetExpireCourse  | json:{"active":"<boolean>","id":"<uuid>"}
+GET /News/{Id} | Id(p) 
+GET /News/GetRepliesComments | Id(q) 
+GET /News/GetNewsComments | NewsId(q) 
+GET /News/GetNewsCategory/{Id} | Id(p) 
+GET /News/GetNewsWithCategory/{Id} | Id(p) 
+GET /News/GetListNewsCategory  
+POST /News/CommentLike/{CommentId} | LikeType(q) CommentId(p) 
+POST /News/NewsLike/{NewsId} | NewsId(p) 
+POST /News/NewsDissLike/{NewsId} | NewsId(p) 
+POST /News/NewsRate | NewsId(q) RateNumber(q) 
+POST /News/CreateNewsComment  | json:{"newsId":"<uuid>","userIpAddress":"<string>","title":"<string>","describe":"<string>","userId":"<long>"}
+POST /News/CreateNewsReplyComment  | json:{"newsId":"<uuid>","userIpAddress":"<string>","title":"<string>","describe":"<string>","userId":"<long>","parentId":"<uuid>"}
+POST /News/AddFavoriteNews | NewsId(q) 
+DELETE /News/DeleteFavoriteNews  | json:{"deleteEntityId":"<uuid>"}
+DELETE /News/DeleteLikeNews  | json:{"deleteEntityId":"<uuid>"}
+DELETE /News/DeleteCommentLikeNews  | json:{"deleteEntityId":"<uuid>"}
+GET /News/AdminNewsFilterList | PageNumber(q) RowsOfPage(q) SortingCol(q) SortType(q) Query(q) IsActive(q) 
+GET /News/GetAdminRepliesComments | CommentId(q) 
+GET /News/GetNewsFile | NewsFileId(q) 
+GET /News/GetNewsFileList | NewsId(q) 
+GET /News/GetAdminNewsComments | NewsId(q) 
+POST /News/CreateNewsCategory  
+POST /News/SetUrlForNews | ThumbImageAddress(q) ImageAddress(q) NewsId(q) 
+POST /News/CreateNews  
+PUT /News/UpdateNews  
+PUT /News/ActiveDeactiveNews  
+GET /Course/CommentManagment | PageNumber(q) RowsOfPage(q) SortingCol(q) SortType(q) Query(q) Accept(q) TeacherId(q) userId(q) 
+GET /Course/CommentManagmentTeacher | PageNumber(q) RowsOfPage(q) SortingCol(q) SortType(q) Query(q) Accept(q) userId(q) 
+GET /Course/GetCourseCommnets/{CourseId} | CourseId(p) 
+GET /Course/GetCourseReplyCommnets/{CourseId}/{CommentId} | CourseId(p) CommentId(p) 
+POST /Course/AcceptCourseComment | CommentCourseId(q) 
+POST /Course/AddCommentCourse  
+PUT /Course/UpdateCourseComment  
+POST /Course/AddCourseCommentLike | CourseCommandId(q) 
+POST /Course/AddCourseCommentDissLike | CourseCommandId(q) 
+POST /Course/AddReplyCourseComment  
+DELETE /Course/DeleteCourseCommentLike | CourseCommandId(q) 
+GET /Course/GetCreate  
+POST /CourseReserve/SendReserveToCourse  | json:{"courseId":"<uuid>","courseGroupId":"<long>","studentId":"<long>"}
+POST /CourseReserve/ReserveAdd  | json:{"courseId":"<uuid>"}
+GET /CourseReserve/{CourseId} | CourseId(p) 
+GET /CourseReserve  
+DELETE /CourseReserve  | json:{"id":"<uuid>"}
+GET /Home/GetCoursesWithPagination | RowsOfPage(q) SortingCol(q) SortType(q) Query(q) CostDown(q) CostUp(q) TechCount(q) ListTech(q) courseLevelId(q) CourseTypeId(q) StartDate(q) EndDate(q) TeacherId(q) PageNumber(q) 
+GET /Home/GetCoursesTop | Count(q) 
+GET /Course/CourseList | PageNumber(q) RowsOfPage(q) SortingCol(q) SortType(q) Query(q) 
+POST /Sign/Login  | json:{"phoneOrGmail":"rahimytaha9@gmail.com","password":"12345678","rememberMe":true}
+POST /Sign/SendVerifyMessage  | json:{"gmail":"rahimitaha3449@gmail.com"}
+POST /Sign/VerifyMessage  | json:{"phoneNumber":"","verifyCode":"0000"}
+POST /Sign/Register  | json:{"password":"","gmail":"","phoneNumber":""}
+POST /Sign/ForgetPassword  | json:{"email":"","baseUrl":"https://localhost:5173/resetpassword"}
+POST /Sign/Reset  | json:{"gmail":"","newPassword":"string","resetValue":"string"}
+GET /Status  
+PUT /Status  | json:{"statusName":"<string>","describe":"<string>","statusNumber":"<integer>","id":"<integer>"}
+POST /Status  | json:{"statusName":"<string>","describe":"<string>","statusNumber":"<integer>"}
+GET /CourseGroup/GetCourseGroup | TeacherId(q) CourseId(q) 
+GET /CourseGroup/Details | Id(q) 
+GET /CourseGroup | PageNumber(q) RowsOfPage(q) SortingCol(q) SortType(q) Query(q) 
+POST /CourseGroup  
+DELETE /CourseGroup  
+PUT /CourseGroup  
+GET /Home/GetTechnologies  
+GET /CourseType/GetCourseTypes  
+GET /CourseLevel/GetAllCourseLevel  
+POST /Ban/Preview  | json:{"type":"ip","value":"203.0.113.9"}
+POST /Ban/Create  | json:{"type":"user","value":"123","message":"blocked for abuse","reason":"multi-account spam","expiresAt":"2026-07-01T00:00:00.000Z","force":false}
+POST /Ban/Lift  | json:{"caseId":"V1StGXR8_Z5jdHi6B-myT"}
+GET /Ban/Cases | page(q) pageSize(q) active(q) 
+GET /Ban/Identities | page(q) pageSize(q) active(q) type(q) source(q) 
+GET /Ban/Stats  
+GET /Ban/Lookup | type(q) value(q) 

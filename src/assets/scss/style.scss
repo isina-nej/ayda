@@ -1,0 +1,80 @@
+body,
+.tooltip,
+.popover,
+.swal2-popup,
+.apexcharts-canvas text,
+.react-hot-toast,
+.fc {
+  font-family: 'Vazirmatn', Tahoma, Helvetica, Arial, sans-serif !important;
+}
+
+.ltr-text {
+  direction: ltr;
+  unicode-bidi: plaintext;
+  display: inline-block;
+}
+
+.react-dataTable .rdt_TableCell,
+.react-dataTable .rdt_TableCol {
+  justify-content: flex-start;
+}
+
+.table-empty-state {
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: #b9b9c3;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+.rich-content {
+  line-height: 2;
+  img {
+    max-width: 100%;
+  }
+}
+
+.dark-layout,
+.semi-dark-layout .main-menu {
+  .react-dataTable {
+    header,
+    .rdt_Table,
+    .rdt_TableHeadRow,
+    .rdt_TableRow,
+    .rdt_Pagination {
+      background-color: #283046;
+      color: #b4b7bd;
+    }
+    .rdt_TableHeadRow {
+      background-color: #343d55;
+    }
+  }
+}
+
+.card > .card-header {
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+
+.text-clamp-1,
+.text-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  word-break: break-word;
+  white-space: normal;
+}
+
+.text-clamp-1 {
+  -webkit-line-clamp: 1;
+}
+
+.text-clamp-2 {
+  -webkit-line-clamp: 2;
+}
